@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAX FITNESS | Discipline Is Divinity</title>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* RESET */
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0a0a0a;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    a {text-decoration: none; color: inherit;}
+    img {max-width:100%; display:block;}
+    h1,h2,h3 {
+      font-family: 'UnifrakturCook', cursive;
+      letter-spacing: 1px;
+      color: #f5f5f5;
+    }
+
+    /* HERO */
+    header {
+      text-align: center;
+      padding: 8rem 1rem 6rem;
+      background: #0a0a0a;
+    }
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+      margin-bottom: 2rem;
+      letter-spacing: 2px;
+    }
+    .btn-group a {
+      display:inline-block;
+      padding: 0.8rem 1.5rem;
+      border: 1px solid #f5f5f5;
+      margin: 0 0.5rem;
+      font-weight:600;
+      font-size: 0.9rem;
+    }
+
+    /* SHOP */
+    section#shop {
+      text-align:center;
+      padding: 5rem 1rem;
+    }
+    section#shop h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #121212;
+      padding: 2rem 1.5rem;
+      border: 1px solid #1f1f1f;
+      transition: transform 0.2s ease;
+    }
+    .card:hover {transform: scale(1.02);}
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+    .price {
+      font-size: 1rem;
+      margin-bottom: 1.2rem;
+      color: #aaa;
+    }
+    .buy-btn {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      border: 1px solid #f5f5f5;
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+
+    /* ABOUT */
+    section#about {
+      padding: 5rem 1.5rem;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      color: #ddd;
+    }
+    section#about h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    section#about p {
+      font-size: 1rem;
+      color: #bbb;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid #1a1a1a;
+      text-align: center;
+      padding: 3rem 1rem;
+      font-size: 0.9rem;
+      color: #888;
+    }
+    .socials {
+      margin-bottom: 1rem;
+    }
+    .socials a {
+      margin: 0 0.5rem;
+      font-size: 1rem;
+      color: #f5f5f5;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      header h1 {font-size: 2.4rem;}
+      section#shop h2, section#about h2 {font-size: 1.6rem;}
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>JAX FITNESS</h1>
+    <p>DISCIPLINE IS DIVINITY</p>
+    <div class="btn-group">
+      <a href="#shop">Shop Plans</a>
+      <a href="#about">Learn More</a>
+    </div>
+  </header>
+
+  <section id="shop">
+    <h2>SHOP PLANS</h2>
+    <div class="products">
+      <div class="card">
+        <h3>PPL Strength Blueprint</h3>
+        <p class="price">£14.99</p>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+      <div class="card">
+        <h3>Arm Overload Protocol</h3>
+        <p class="price">£9.99</p>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+      <div class="card">
+        <h3>Glute &amp; Posterior Chain Builder</h3>
+        <p class="price">£12.99</p>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+      <div class="card">
+        <h3>Lean Bulk Nutrition Guide</h3>
+        <p class="price">£7.99</p>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>PHILOSOPHY</h2>
+    <p>
+      JAX FITNESS embodies cold focus and relentless discipline.<br><br>
+      No shortcuts. No hype. Just results.<br><br>
+      Created by Jack Pearce — athlete, developer, and founder of TrackMaxx.<br>
+      The mission is simple: build the body and mind through pure consistency.
+    </p>
+  </section>
+
+  <footer>
+    <div class="socials">
+      <a href="https://www.tiktok.com/@jxck_023" target="_blank">TikTok</a> |
+      <a href="https://www.instagram.com/jackwd9" target="_blank">Instagram</a> |
+      <a href="#">YouTube</a>
+    </div>
+    <p>© 2025 JAX FITNESS — Discipline Is Divinity</p>
+  </footer>
+</body>
+</html>
